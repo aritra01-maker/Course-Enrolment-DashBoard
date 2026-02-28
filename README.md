@@ -1,16 +1,97 @@
-# React + Vite
+# 📚 Course Enrollment Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An advanced ReactJS dashboard for managing student course enrollments using modern data structures and optimized rendering.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- Add new student
+- Remove student by ID
+- Display students sorted by GPA (Descending)
+- Filter students by course
+- Display all unique courses
+- GPA statistics (Average, Highest, Lowest)
+- LocalStorage persistence
+- Optimized using useMemo
+- No direct state mutation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧠 Data Structures Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🔹 Map
+Used internally for:
+
+Map<number, Student>
+
+- O(1) insertion
+- O(1) deletion
+- O(1) lookup
+
+### 🔹 Set
+Used for:
+
+Set<string> enrolledCourses
+
+- Ensures course uniqueness
+- O(1) average lookup
+
+---
+
+## ⚙️ Technologies Used
+
+- React (Functional Components)
+- Vite
+- useState
+- useMemo
+- useEffect
+- JavaScript ES6+
+
+---
+
+## 📊 Time Complexity Analysis
+
+### Filtering Students by Course
+
+Let:
+- n = number of students
+
+Operation:
+
+students.filter(student => student.enrolledCourses.has(course))
+
+- filter → O(n)
+- Set.has() → O(1)
+
+Total Time Complexity:
+
+O(n)
+
+Space Complexity:
+
+O(n)
+
+---
+
+## 🗂 Project Structure
+src/
+│
+├── components/
+├── hooks/
+├── styles/
+├── App.jsx
+└── main.jsx
+
+---
+
+## ▶️ How To Run
+
+```bash
+npm install
+npm run dev
+
+📌 Author
+
+Aritra Talukdar
+CSE Undergraduate

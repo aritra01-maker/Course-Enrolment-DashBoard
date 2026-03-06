@@ -49,6 +49,17 @@ Set<string> enrolledCourses
 - JavaScript ES6+
 
 ---
+## 📸 Application Screenshots
+
+### Dashboard:
+<p align="center">
+  <img src="screenshots/dashboard.png" width="800">
+</p>
+
+### Filter Functionality:
+<p align="center">
+  <img src="screenshots/filter_functionality.png" width="800">
+</p>
 
 ## 📊 Time Complexity Analysis
 
